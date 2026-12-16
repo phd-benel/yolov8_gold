@@ -61,13 +61,12 @@ The modified architecture aims to enhance the representation of small and visual
 [https://github.com/phd-benel/yolov8_improved_exp/blob/main/ultralytics/cfg/models/v8/yolov8_gold.yaml](https://github.com/phd-benel/yolov8_improved_exp/blob/main/ultralytics/cfg/models/v8/yolov8_gold.yaml)
 
 <p align="center">
-&#x20; \<img src="[https://github.com/phd-benel/yolov8_gold/assets/82882383/28daae33-28c2-4113-abfc-cdf9e1a3a4a0](https://github.com/phd-benel/yolov8_gold/assets/82882383/28daae33-28c2-4113-abfc-cdf9e1a3a4a0)" alt="YOLOv8-Gold architecture" width="85%">
+  <img src="https://github.com/phd-benel/yolov8_gold/assets/82882383/28daae33-28c2-4113-abfc-cdf9e1a3a4a0" alt="YOLOv8-Gold architecture" width="85%">
 </p>
 
 <p align="center">
-&#x20; \<em>Figure 1. Overall architecture of the proposed YOLOv8-Gold model. Orange blocks represent the modules introduced into the original YOLOv8 architecture.\</em>
+  <em>Figure 1. Overall architecture of the proposed YOLOv8-Gold model. Orange blocks represent the modules introduced into the original YOLOv8 architecture.</em>
 </p>
-
 For a more detailed explanation of the architecture and implementation, see:
 
 [https://github.com/phd-benel/yolov8_gold/issues/1](https://github.com/phd-benel/yolov8_gold/issues/1)
