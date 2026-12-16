@@ -2,8 +2,19 @@
 
 **An improved YOLOv8-based object detection model for automated detection of broken glass insulators in UAV-based power line inspection, using the Gold-YOLO Gather-and-Distribute mechanism for enhanced feature fusion and small-defect detection.**
 
-\<p align="center">   \<a href="[https://doi.org/10.1007/978-3-031-54318-0_27](https://doi.org/10.1007/978-3-031-54318-0_27)">     \<img src="[https://img.shields.io/badge/Paper-Springer%20AI2SD%202023-blue](https://img.shields.io/badge/Paper-Springer%20AI2SD%202023-blue)" alt="Springer Paper">   \</a>   \<img src="[https://img.shields.io/badge/Framework-YOLOv8-orange](https://img.shields.io/badge/Framework-YOLOv8-orange)" alt="YOLOv8">   \<img src="[https://img.shields.io/badge/Architecture-Gold--YOLO-gold](https://img.shields.io/badge/Architecture-Gold--YOLO-gold)" alt="Gold-YOLO">   \<img src="[https://img.shields.io/badge/Task-Defect%20Detection-green](https://img.shields.io/badge/Task-Defect%20Detection-green)" alt="Defect Detection">   \<img src="[https://img.shields.io/badge/Application-UAV%20Inspection-lightgrey](https://img.shields.io/badge/Application-UAV%20Inspection-lightgrey)" alt="UAV Inspection">   \<a href="[https://github.com/phd-benel/VPMBGI](https://github.com/phd-benel/VPMBGI)">     \<img src="[https://img.shields.io/badge/Dataset-VPMBGI-orange](https://img.shields.io/badge/Dataset-VPMBGI-orange)" alt="VPMBGI Dataset">   \</a>   \<img src="[https://img.shields.io/badge/License-AGPL--3.0-red](https://img.shields.io/badge/License-AGPL--3.0-red)" alt="AGPL-3.0 License"> \</p>
-
+<p align="center">
+  <a href="https://doi.org/10.1007/978-3-031-54318-0_27">
+    <img src="https://img.shields.io/badge/Paper-Springer%20AI2SD%202023-blue" alt="Springer Paper">
+  </a>
+  <img src="https://img.shields.io/badge/Framework-YOLOv8-orange" alt="YOLOv8">
+  <img src="https://img.shields.io/badge/Architecture-Gold--YOLO-gold" alt="Gold-YOLO">
+  <img src="https://img.shields.io/badge/Task-Defect%20Detection-green" alt="Defect Detection">
+  <img src="https://img.shields.io/badge/Application-UAV%20Inspection-lightgrey" alt="UAV Inspection">
+  <a href="https://github.com/phd-benel/VPMBGI">
+    <img src="https://img.shields.io/badge/Dataset-VPMBGI-orange" alt="VPMBGI Dataset">
+  </a>
+  <img src="https://img.shields.io/badge/License-AGPL--3.0-red" alt="AGPL-3.0 License">
+</p>
 ---
 
 ## Overview
