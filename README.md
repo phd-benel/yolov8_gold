@@ -113,7 +113,7 @@ If you use this work in your research, please cite the original publication.
 @incollection{benelmostafa2024detecting,
   author    = {Benelmostafa, Badr-Eddine and
                Aitelhaj, Rita and
-               Elmoufid, Mounir and
+               Elmoufid, Mohamed and
                Medromi, Hicham},
   title     = {Detecting Broken Glass Insulators for Automated UAV Power Line Inspection Based on an Improved YOLOv8 Model},
   booktitle = {International Conference on Advanced Intelligent Systems for Sustainable Development},
